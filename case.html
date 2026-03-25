@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
 </head>
 <body class="page-case">
 
@@ -39,8 +40,11 @@
         <!-- Lang switch -->
         <button class="lang-switch" id="lang-switch" aria-label="Switch language"></button>
 
-        <a href="assets/cv.pdf" download class="btn-cv" data-i18n="nav.downloadCV">
-          Descargar CV
+        <a href="assets/cv.pdf" download class="btn-cv">
+          <span class="btn-cv__label" data-i18n="nav.downloadCV">Descargar CV</span>
+          <span class="btn-cv__mobile" aria-hidden="true">
+            <span class="material-symbols-outlined">download</span>CV
+          </span>
         </a>
       </nav>
 

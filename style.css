@@ -1,9 +1,9 @@
 /* ─── Google Fonts ──────────────────────────────────────────────────────────── */
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap');
 
 /* ─── Custom properties ─────────────────────────────────────────────────────── */
 :root {
-  --font-serif: 'DM Serif Display', Georgia, serif;
+  --font-serif: 'Lora', Georgia, serif;
   --font-sans: 'Instrument Sans', system-ui, sans-serif;
 
   --color-bg: #fafaf8;
@@ -156,6 +156,8 @@ header.scrolled {
 /* Works dropdown */
 .nav-dropdown-wrap {
   position: relative;
+  padding-bottom: 14px;
+  margin-bottom: -14px;
 }
 .nav-dropdown-trigger {
   background: none;
@@ -259,11 +261,22 @@ header.scrolled {
   opacity: 0.82;
   transform: translateY(-1px);
 }
+.btn-cv__mobile {
+  display: none;
+  align-items: center;
+  gap: 0.2rem;
+}
+.btn-cv__mobile .material-symbols-outlined {
+  font-size: 1rem;
+  line-height: 1;
+}
 
 /* Mobile nav collapse */
 @media (max-width: 600px) {
   .nav-link { display: none; }
   .header-nav { gap: 0.75rem; }
+  .btn-cv__label { display: none; }
+  .btn-cv__mobile { display: inline-flex; }
 }
 
 /* ─── Main layout ────────────────────────────────────────────────────────────── */
@@ -550,7 +563,8 @@ footer {
   font-size: 0.72rem;
   line-height: 1.6;
   color: var(--color-text);
-  max-width: 560px;
+  max-width: none;
+  width: 100%;
 }
 
 /* ─── Responsive ─────────────────────────────────────────────────────────────── */

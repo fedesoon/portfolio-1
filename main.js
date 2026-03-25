@@ -7,7 +7,7 @@ const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
 // ─── Page detection ───────────────────────────────────────────────────────────
 const isCase = document.body.classList.contains("page-case");
-const caseId = isCase ? new URLSearchParams(location.search).get("id") : null;
+const caseId = isCase ? location.hash.slice(1) || null : null;
 
 // ─── Language ─────────────────────────────────────────────────────────────────
 function setLang(lang) {
@@ -33,7 +33,7 @@ function renderHeader(t) {
     const itemsHTML = t.cases.map((c) => {
       const label = caseImages[c.id].menuLabel;
       const isActive = c.id === activeCaseId;
-      return `<a href="case.html?id=${c.id}"${isActive ? ' class="active"' : ''}>${label}</a>`;
+      return `<a href="case.html#${c.id}"${isActive ? ' class="active"' : ''}>${label}</a>`;
     }).join("");
 
     worksWrap.innerHTML = `
@@ -76,7 +76,7 @@ function renderIndex(t) {
     const card = document.createElement("article");
     card.className = "work-card";
     card.innerHTML = `
-      <a href="case.html?id=${c.id}" class="work-card__link">
+      <a href="case.html#${c.id}" class="work-card__link">
         <div class="work-card__img-wrap">
           <img src="${imgs.cover}" alt="${c.title}" loading="lazy">
         </div>
