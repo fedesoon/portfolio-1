@@ -247,8 +247,8 @@ header.scrolled {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  background: var(--color-text);
-  color: var(--color-bg);
+  background: #888888;
+  color: #ffffff;
   font-family: var(--font-sans);
   font-size: 0.83rem;
   font-weight: 500;
@@ -346,7 +346,7 @@ main {
 .work-card {
   border-radius: var(--radius-md);
   overflow: hidden;
-  background: var(--color-surface);
+  background: #ffffff;
   border: 1px solid var(--color-border);
   transition: box-shadow var(--transition), transform var(--transition);
 }
